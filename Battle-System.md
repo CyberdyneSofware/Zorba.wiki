@@ -3,9 +3,13 @@ Battle:
 
 You will be seeing the enemy’s health, and name alongside your own name, health, and mana. You will be given a list of actions you can do. 
 
+
 Attack:
+
        Attack the enemy factoring your character’s strength and enemy’s defense. Higher strength increases power. Higher defense decreases power.
+
 Magic:
+
         Opens up a menu of various spells 
         Attack Spells: Attack the enemy factoring character’s magic and enemy’s resistance. Higher magic increases power. 
                        Higher resistance decreases power
